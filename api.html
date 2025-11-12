@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REST-API e Conexão com Java (Frontend & Backend)</title>
+  <link rel="stylesheet" href="api.css">
+</head>
+<body>
+
+  <header>
+    <h1>REST-API e Conexão com Java</h1>
+  </header>
+
+  <section id="introducao">
+    <h2>1. O que é uma REST-API?</h2>
+    <p>
+      Uma <strong>REST-API</strong> é uma interface que permite que diferentes sistemas troquem informações através do protocolo <strong>HTTP</strong>.
+      Esse tipo de API segue princípios de arquitetura REST e é amplamente usado para integrar aplicações web e móveis.
+      A comunicação acontece com dados geralmente no formato <strong>JSON</strong>, tornando a interação simples e eficiente.
+    </p>
+  </section>
+
+  <section id="principios">
+    <h2>2. Princípios da Arquitetura REST</h2>
+    <ul>
+      <li><strong>Separação Cliente-Servidor:</strong> o cliente solicita recursos e o servidor os fornece, mantendo responsabilidades distintas.</li>
+      <li><strong>Independência de Estado:</strong> cada requisição contém todas as informações necessárias para ser processada.</li>
+      <li><strong>Cache:</strong> as respostas podem ser armazenadas para reduzir o tempo de resposta.</li>
+      <li><strong>Interface Uniforme:</strong> o uso consistente de URLs e métodos HTTP facilita o desenvolvimento e manutenção.</li>
+      <li><strong>Camadas:</strong> a comunicação pode passar por diferentes níveis, como proxies e firewalls, sem afetar o funcionamento.</li>
+    </ul>
+
+  </section>
+
+  <section id="backend-java">
+    <h2>3. REST API no Back-end com Java</h2>
+    <p>
+      O <strong>back-end em Java</strong> é responsável por processar regras de negócio, gerir bancos de dados e responder a requisições do cliente.
+      Frameworks como <strong>Spring Boot</strong> simplificam a criação de endpoints REST, permitindo construir APIs escaláveis e seguras.
+    </p>
+    <ul>
+      <li>Implementação com <strong>Spring Boot</strong> ou Jakarta EE.</li>
+      <li>Endpoints definidos com anotações como <code>@RestController</code> e <code>@GetMapping</code>.</li>
+      <li>Respostas estruturadas em <strong>JSON</strong> para interoperabilidade.</li>
+      <li>Integração com bases de dados via <strong>JPA/Hibernate</strong>.</li>
+    </ul>
+  </section>
+
+  <section id="frontend-java">
+    <h2>4. REST API no Front-end com Java</h2>
+    <p>
+      Aplicações Java também podem atuar como cliente REST, consumindo APIs através de bibliotecas como <strong>HttpClient</strong> ou <strong>Retrofit</strong>.
+      Essa integração permite que a camada visual receba e envie dados ao servidor de forma assíncrona e eficiente.
+    </p>
+    <ul>
+      <li>Consumo de endpoints via HTTP.</li>
+      <li>Troca de dados em formato JSON.</li>
+      <li>Facilidade na atualização dinâmica da interface.</li>
+      <li>Separação clara entre lógica de apresentação e regras de negócio.</li>
+    </ul>
+  </section>
+
+  <p><a href="index.html">Voltar à página inicial</a></p>
+
+</body>
+</html>
